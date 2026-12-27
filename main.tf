@@ -1,6 +1,6 @@
 # Molecule: KMS Key with Alias
 module "key" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-kms-key-aws.git?ref=f16ebd8db9aaa31a3cf39734385394e9e5a460a0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-kms-key-aws.git?ref=v1.1.0"
 
   context                  = module.this.context
   description              = var.description
@@ -12,7 +12,7 @@ module "key" {
 }
 
 module "alias" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-kms-alias-aws.git?ref=90bdb0e3a5c3351b0681cdf23bc63091996048a3"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-kms-alias-aws.git?ref=v1.1.0"
 
   context       = module.this.context
   target_key_id = module.key.key_id
