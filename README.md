@@ -25,7 +25,7 @@ A composite (molecule) Terraform module that provisions a customer-managed AWS K
 
 ```hcl
 module "kms" {
-  source = "git::https://github.com/PlatformStackPulse/tf-molecule-kms-key-alias-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-molecule-kms-key-alias-aws.git?ref=v1.1.1"
 
   namespace   = "psp"
   environment = "prod"
@@ -54,8 +54,8 @@ No providers.
 
 | Name | Source | Version |
 |------|--------|---------|
-| <a name="module_alias"></a> [alias](#module\_alias) | git::https://github.com/PlatformStackPulse/tf-atom-kms-alias-aws.git | 90bdb0e3a5c3351b0681cdf23bc63091996048a3 |
-| <a name="module_key"></a> [key](#module\_key) | git::https://github.com/PlatformStackPulse/tf-atom-kms-key-aws.git | f16ebd8db9aaa31a3cf39734385394e9e5a460a0 |
+| <a name="module_alias"></a> [alias](#module\_alias) | git::https://github.com/PlatformStackPulse/tf-atom-kms-alias-aws.git | v1.1.0 |
+| <a name="module_key"></a> [key](#module\_key) | git::https://github.com/PlatformStackPulse/tf-atom-kms-key-aws.git | v1.1.0 |
 | <a name="module_this"></a> [this](#module\_this) | git::https://github.com/PlatformStackPulse/tf-label.git | v1.0.0 |
 
 ### Resources
